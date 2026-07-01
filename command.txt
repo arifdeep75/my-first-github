@@ -1,6 +1,8 @@
-echo "# my-first-github" >> README.md
+1. once only
 git init
-git add README.md
+2. every time changes occured
+git add .
+3.Everytime u commit
 git commit -m "first commit"
 git branch -M main
 git remote add origin https://github.com/arifdeep75/my-first-github.git
